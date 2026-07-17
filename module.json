@@ -1,0 +1,17 @@
+{
+  "id": "introduce-npc",
+  "title": "NSC/Charakter vorstellen",
+  "description": "Vollbild-Overlay bei allen Clients, um einen NSC oder Charakter buehnenwirksam vorzustellen. Portiert aus Phase 12 des DnD-Programm-Webapp-Projekts.",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.365"
+  },
+  "authors": [{ "name": "DnD-Programm Port" }],
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/style.css"],
+  "socket": true,
+  "url": "",
+  "manifest": "",
+  "download": ""
+}
